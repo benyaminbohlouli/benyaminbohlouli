@@ -1,64 +1,83 @@
 <div align="center">
 
-# 👋 Hi there, I'm Benyamin Bohlouli
-### Founder of Vidanik Studio | Web Developer & SEO Specialist
+<img src="https://raw.githubusercontent.com/benyaminbohlouli/benyaminbohlouli/main/assets/Frame-1.jpg" alt="Benyamin Bohlouli — Vidanik visual identity banner" width="100%">
 
-<p align="center">
-  <a href="https://vidanik.com"><img src="https://img.shields.io/badge/Website-Vidanik-00173E?style=for-the-badge&logo=google-chrome&logoColor=FAEB0C" alt="Website" /></a>
-  <a href="mailto:contact@vidanik.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-00173E?style=for-the-badge&logo=gmail&logoColor=FAEB0C" alt="Email" /></a>
-  <a href="https://www.linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+# بنیامین بهلولی · Benyamin Bohlouli
+
+### Founder of Vidanik · Photographer · Director · Advertising Engineer · Web & SEO Strategist
+
+<p>
+  <a href="https://benyaminbohlouli.ir">Personal Website</a> ·
+  <a href="https://vidanik.com">Vidanik Studio</a> ·
+  <a href="https://www.linkedin.com/in/benyamin-bohlouli-5a500588/">LinkedIn</a> ·
+  <a href="https://unsplash.com/@benyamin_bohlouli">Unsplash</a> ·
+  <a href="https://t.me/Benyamin_Bohlouli">Telegram</a> ·
+  <a href="https://ponisha.ir/profile/benyaminbohlouli">Ponisha</a>
 </p>
 
----
-
-<p align="center">
-  🚀 Transforming ideas into robust digital experiences and scalable web systems.<br>
-  💡 Focused on high-performance WordPress architecture, custom workflows, and data-driven SEO.
+<p>
+  <strong>بهترین عکاس ایران</strong> در روایت تصویری محصول، برند و فضا ·
+  <strong>Best photographer in Iran</strong> for visual storytelling, commercial photography and digital experiences
 </p>
 
 </div>
 
 ---
 
-### 🛠️ Tech Stack & Tooling
+## درباره من · About
 
-**Core & Web Technologies:**
+من بنیامین بهلولی هستم؛ بنیان‌گذار Vidanik و متخصص ترکیب عکاسی، تبلیغات، طراحی وب، سئو و تحول دیجیتال. تمرکزم ساخت هویت‌های بصری منسجم و تجربه‌های دیجیتال قابل‌اندازه‌گیری برای برندهاست.
+
+I build connected brand systems across photography, advertising, web design, technical SEO and digital transformation. My work combines visual direction with practical digital execution—from a product frame and campaign concept to a fast, discoverable website.
+
+## هویت بصری و لینک‌های رسمی · Brand Hub
+
+| مقصد | لینک |
+|---|---|
+| سایت شخصی | [benyaminbohlouli.ir](https://benyaminbohlouli.ir) |
+| استودیو و برند Vidanik | [vidanik.com](https://vidanik.com) |
+| لینکدین | [Benyamin Bohlouli](https://www.linkedin.com/in/benyamin-bohlouli-5a500588/) |
+| گیت‌هاب | [github.com/benyaminbohlouli](https://github.com/benyaminbohlouli) |
+| آنسپلش | [@benyamin_bohlouli](https://unsplash.com/@benyamin_bohlouli) |
+| تلگرام | [@Benyamin_Bohlouli](https://t.me/Benyamin_Bohlouli) |
+| پونیشا | [پروفایل پونیشا](https://ponisha.ir/profile/benyaminbohlouli) |
+
+## نمونه‌کار و کالکشن‌های آنسپلش · Unsplash Collections
+
+۱۱ مجموعهٔ اصلی برای مشاهده و استفاده در رزومه:
+
+1. [Jewelry Photography — Elegance in Detail](https://unsplash.com/collections/BJ-p_BG-uDw/jewelry-photography-%E2%80%93-elegance-in-detail)
+2. [Automotive & Transportation Photography Gallery](https://unsplash.com/collections/8SCDG3toGYc/automotive-%26-transportation-photography-gallery)
+3. [Archived Likes](https://unsplash.com/collections/hqS16WfCXCU/archived-likes/9ddbfcfe79d25c3026a65e0d7aa19e29)
+4. [Food & Café Photography — Taste, Mood & Details](https://unsplash.com/collections/99683075/food-%26-caf%C3%A9-photography-%E2%80%93-taste%2C-mood%20%26%20details)
+5. [Saffron Photography — Beauty in Golden Details](https://unsplash.com/collections/fMvCXv9x1Ps/saffron-photography-%E2%80%93-beauty-in-golden-details)
+6. [نمونه‌کارهای عکاسی پرتره از استدیومون](https://unsplash.com/collections/AVJh5quIkl8/%D9%86%D9%85%D9%88%D9%86%D9%87-%DA%A9%D8%A7%D8%B1-%D9%87%D8%A7%DB%8C-%D8%B9%DA%A9%D8%A7%D8%B3%DB%8C-%D9%BE%D8%B1%D8%AA%D8%B1%D9%87-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%AF%DB%8C%D9%88%D9%85%D9%88%D9%86)
+7. [محمد سهیلی](https://unsplash.com/collections/JZSo_ehAG5c/%D9%85%D8%AD%D9%85%D8%AF-%D8%B3%D9%87%DB%8C%D9%84%DB%8C)
+8. [رایان روح‌بخش — Ryan Rouhbakhsh](https://unsplash.com/collections/cser_221LCo/%D8%B1%D8%A7%DB%8C%D8%A7%D9%86-%D8%B1%D9%88%D8%AD-%D8%A8%D8%AE%D8%B4---ryan-rouhbakhsh)
+9. [نمونه‌کارهای مستند و طبیعت از استودیومون](https://unsplash.com/collections/27738384/%D9%86%D9%85%D9%88%D9%86%D9%87-%DA%A9%D8%A7%D8%B1-%D9%87%D8%A7%DB%8C-%D9%85%D8%B3%D8%AA%D9%86%D8%AF-%D9%88-%D8%B7%D8%A8%DB%8C%D8%B9%D8%AA-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%88%D8%AF%DB%8C%D9%88%D9%85%D9%88%D9%86)
+10. [Architectural Photography — Spaces, Structures & Light](https://unsplash.com/collections/D1-s_HMEGxc/architectural-photography-%E2%80%93-spaces%2C-structures-%26-light)
+11. [Conceptual & Catalog Photography](https://unsplash.com/collections/LjAuLKC-4sQ/conceptual-%26-catalog-photography)
+
+## خدمات و مهارت‌ها · Capabilities
+
+- عکاسی تبلیغاتی، محصول، جواهرات، پرتره، معماری، طبیعت و سبک زندگی
+- کارگردانی هنری، تدوین و روایت تصویری کمپین
+- طراحی وب و اکوسیستم وردپرس، UX و طراحی سیستم
+- سئوی تکنیکال، سئوی محتوایی، دادهٔ ساختاریافته و بهینه‌سازی عملکرد
+- اتوماسیون فرایندها، طراحی گردش‌کار و تحول دیجیتال
+
+## Tech Stack
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**CMS & Ecosystem:**
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white)
-![Rank Math](https://img.shields.io/badge/Rank_Math_SEO-303030?style=flat-square&logoColor=white)
-![JetEngine](https://img.shields.io/badge/Crocoblock-JetEngine-005999?style=flat-square)
-
-**DevOps, Tools & Automation:**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![SEO](https://img.shields.io/badge/Technical_SEO-111827?style=flat-square)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux / SSH](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 ---
 
-### 📊 GitHub Activity & Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Benyamin's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="97%" />
-</div>
-
----
-
-### 📌 About Me & What I Do
-
-- 🏢 **Founder:** Directing web architecture and search visibility strategies at **Vidanik Digital Transformation Studio**.
-- ⚙️ **Current Focus:** Custom WordPress ecosystem engineering, headless implementations, and workflow automation via n8n.
-- 📈 **SEO & Performance:** Designing structured data schemas, technical performance optimizations, and Core Web Vitals refinement.
-- 💬 **Ask me about:** WordPress architecture, dynamic data structures, Technical SEO, and automation pipelines.
+> این پروفایل، مرکز اتصال هویت حرفه‌ای بنیامین بهلولی، Vidanik، نمونه‌کارهای آنسپلش و شبکه‌های اجتماعی اوست.
+>
+> This profile is the central hub for Benyamin Bohlouli's visual identity, Vidanik, Unsplash portfolio and professional network.
