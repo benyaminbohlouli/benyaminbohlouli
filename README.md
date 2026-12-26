@@ -84,6 +84,12 @@ I build connected brand systems across photography, advertising, web design, tec
 
 للتعاون: [الموقع الشخصي](https://benyaminbohlouli.ir) · [Vidanik](https://vidanik.com) · [LinkedIn](https://www.linkedin.com/in/benyamin-bohlouli-5a500588/) · [Unsplash](https://unsplash.com/@benyamin_bohlouli) · [Telegram](https://t.me/Benyamin_Bohlouli)
 
+## LinkedIn-aligned services & skills
+
+Photography · Product Photography · Commercial Photography · Art Direction · Video Production · Video Editing · Graphic Design · Web Design · WordPress · Technical SEO · Digital Marketing · Advertising · Brand Strategy · Content Strategy · Social Media Marketing · Figma · Adobe Photoshop · Scriptwriting · Storytelling
+
+For projects, contact me through [LinkedIn](https://www.linkedin.com/in/benyamin-bohlouli-5a500588/), [benyaminbohlouli.ir](https://benyaminbohlouli.ir) or [Vidanik](https://vidanik.com).
+
 ---
 
 > این پروفایل، مرکز اتصال هویت حرفه‌ای بنیامین بهلولی، Vidanik، نمونه‌کارهای آنسپلش و شبکه‌های اجتماعی اوست.
