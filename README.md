@@ -76,6 +76,14 @@ I build connected brand systems across photography, advertising, web design, tec
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
+## العربية · Arabic
+
+أنا بنيامين بهلولي، مؤسس Vidanik ومتخصص في التصوير التجاري والإخراج والمونتاج وتصميم المواقع وتحسين محركات البحث والتحول الرقمي في مشهد، إيران. أساعد العلامات التجارية على تحويل الأفكار إلى صور وحملات وتجارب رقمية متكاملة.
+
+الخدمات: تصوير المنتجات والإعلانات، الإخراج الفني، إنتاج الفيديو، المونتاج، كتابة السيناريو، الهوية البصرية، تصميم مواقع WordPress، تحسين محركات البحث التقني والمحتوى، تحليل الحملات وإدارة محتوى الشبكات الاجتماعية.
+
+للتعاون: [الموقع الشخصي](https://benyaminbohlouli.ir) · [Vidanik](https://vidanik.com) · [LinkedIn](https://www.linkedin.com/in/benyamin-bohlouli-5a500588/) · [Unsplash](https://unsplash.com/@benyamin_bohlouli) · [Telegram](https://t.me/Benyamin_Bohlouli)
+
 ---
 
 > این پروفایل، مرکز اتصال هویت حرفه‌ای بنیامین بهلولی، Vidanik، نمونه‌کارهای آنسپلش و شبکه‌های اجتماعی اوست.
